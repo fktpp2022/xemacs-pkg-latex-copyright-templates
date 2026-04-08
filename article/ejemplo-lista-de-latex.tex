@@ -1,0 +1,24 @@
+\documentclass[draft]{article}
+\usepackage{eso-pic}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{ifdraft}
+\ifdraft{ 
+ \definecolor{lightgray}{gray}{.85}
+
+ \AddToShipoutPicture{%
+  \AtTextCenter{%
+   \makebox(0,0)[c]{\resizebox{\textwidth}{!}{%
+\rotatebox{45}{\textsf{\textbf{\color{lightgray}
+\parbox{3cm}{
+Autor:\\ Uwe Brauer\\  UCM}}}}}}
+  }
+ }
+} { } % ifdraft
+\usepackage{lipsum}
+\begin{document}
+
+\lipsum
+
+
+\end{document}

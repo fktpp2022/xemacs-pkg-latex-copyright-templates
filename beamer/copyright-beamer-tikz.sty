@@ -1,0 +1,19 @@
+% courtesy of samcarter
+% https://github.com/josephwright/beamer/issues/730
+% Works with pdflatex and xelatex
+\ProvidesPackage{copyright-beamer-tikz}
+
+
+\usepackage{tikz}
+\addtobeamertemplate{footline}{%
+\begin{tikzpicture}[remember picture, overlay]
+  \node[red,rotate=20,font=\Huge,text width=10cm,align=center,opacity=0.4] at (current page.center) {
+        Copyright
+        
+        UCM
+        
+        Cálculo Numérico
+        
+        Uwe Brauer
+};
+\end{tikzpicture}}{}

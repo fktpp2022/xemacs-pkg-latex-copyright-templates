@@ -1,0 +1,43 @@
+% works only with texlive 2021
+% courtesy of Ulrike Fischer 
+% https://www.listserv.dfn.de/sympa/arc/tex-d-l/2021-11/msg00005.html
+
+\RequirePackage{pdfmanagement-testphase}
+\DeclareDocumentMetadata{}
+\documentclass{beamer}
+\usetheme[secheader]{Madrid}
+\useoutertheme{infolines}
+\useoutertheme[footline=authortitle]{miniframes}
+\usepackage{lipsum}
+\usepackage{eso-pic}
+\usepackage{transparent}
+\AddToShipoutPictureFG{%
+  \AtPageCenter{%
+    \makebox(0,0)[c]{%
+      \rotatebox{45}{%
+        \color{red}%
+        \Huge\bfseries
+        \texttransparent{0.25}{%
+          \parbox{\textheight}{\centering
+            Copyright\\ UCM\\Cálculo Numérico\\Uwe Brauer%
+          }%
+        }%
+      }%
+    }%
+  }
+}
+
+\begin{document}
+\begin{frame}[<+->]
+\lipsum[1]
+\end{frame}
+
+\begin{frame}[<+->]
+  \frametitle{Block}
+
+  \begin{block}{test}
+\lipsum[1]
+  \end{block}
+\end{frame}
+
+\end{document}

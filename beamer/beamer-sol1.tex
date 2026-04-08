@@ -1,0 +1,47 @@
+\documentclass[handout,envcountsect]{beamer}
+% does not work well with usethemes
+%\usetheme[secheader]{Madrid}
+% \usetheme{CambridgeUS} 
+%\useoutertheme{infolines}
+%\useoutertheme[footline=authortitle]{miniframes}
+\usepackage{lipsum}
+\usepackage{background}
+\backgroundsetup{
+    placement=center,
+    scale=2,
+    contents={
+      \parbox{3.5cm}
+      {Copyright\newline Here\newline This \newline Uwe Brauer}
+  },
+    opacity=10
+}
+\setbeamertemplate{background}{\BgMaterial}
+
+  \title{Something}
+
+\date{29-10-2021}
+  \author{Uwe Brauer}
+
+\begin{document}
+
+\begin{frame}
+ 
+  \titlepage
+
+\end{frame}
+
+\section{Introduction}
+
+
+\begin{frame}[<+->]
+
+\lipsum[1]
+\end{frame}
+\begin{frame}[<+->]
+  \frametitle{Block}
+
+  \begin{block}{test}
+\lipsum[2]
+  \end{block}
+\end{frame}
+\end{document}

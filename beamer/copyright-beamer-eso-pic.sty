@@ -1,0 +1,25 @@
+% courtesy of Markus Kohm <markus.kohm@gmx.de>
+% https://www.listserv.dfn.de/sympa/arc/tex-d-l/2021-10/msg00052.html
+% does not work with XeLaTeX only pdflatex
+\ProvidesPackage{copyright-beamer-eso-pic}
+
+\useoutertheme{infolines}
+\useoutertheme[footline=authortitle]{miniframes}
+\usepackage{eso-pic}
+\usepackage{transparent}
+\AddToShipoutPictureFG{%
+  \AtPageCenter{%
+    \makebox(0,0)[c]{%
+      \rotatebox{45}{%
+        \color{red!90}%
+        \Huge\bfseries
+        \texttransparent{0.25}{%
+          \parbox{\textheight}{\centering
+            Copyright\\ UCM\\Cálculo Numérico\\Uwe Brauer%
+          }%
+        }%
+      }%
+    }%
+  }
+}
+

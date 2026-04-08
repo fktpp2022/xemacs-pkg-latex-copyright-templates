@@ -1,0 +1,35 @@
+\documentclass{beamer}
+\usepackage{lipsum}
+% \usetheme{Madrid}
+%\usetheme{Boadilla}
+% \usetheme{CambridgeUS} 
+
+\usepackage{tikz}
+\setbeamertemplate{background}{%
+\begin{tikzpicture}[overlay,remember picture]
+  \node[anchor=north west,scale=3] at ([shift={(1in,-1in)}]current page.north west) {
+\begin{minipage}{0.7\linewidth}
+\textcolor{red!25}{
+    UCM\newline Uwe Brauer\newline Análisis Numérico}
+\end{minipage}
+};
+
+\end{tikzpicture}%
+}
+
+\begin{document}
+\begin{frame}[<+->]
+
+\lipsum[1]
+\end{frame}
+
+\begin{frame}[<+->]
+  \frametitle{Block}
+
+  \begin{block}{test}
+\lipsum
+  \end{block}
+\end{frame}
+
+
+\end{document}

@@ -1,0 +1,32 @@
+\documentclass{beamer}
+\usepackage{fullpage}
+%\usetheme[secheader]{Madrid}
+% \usetheme{CambridgeUS} 
+%\useoutertheme{infolines}
+%\useoutertheme[footline=authortitle]{miniframes}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{type1cm}
+\usepackage{eso-pic}
+\makeatletter
+\AddToShipoutPictureFG{%
+            \setlength{\@tempdimb}{.5\paperwidth}%
+            \setlength{\@tempdimc}{.5\paperheight}%
+            \setlength{\unitlength}{1pt}%
+            \put(\strip@pt\@tempdimb,\strip@pt\@tempdimc){%
+        \makebox(0,0){\rotatebox{58}{%\textcolor[grey]{0.90}%
+\textcolor{red!20}
+        {\fontsize{3cm}{3cm}\selectfont{UCM}
+    }}}%
+            }%
+}
+\makeatother
+\usepackage{lipsum}
+\begin{document}
+\begin{frame}[<+->]
+  \begin{block}{Test}
+\lipsum[1]    
+  \end{block}
+
+\end{frame}
+\end{document}

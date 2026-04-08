@@ -1,0 +1,36 @@
+\documentclass[12pt]{article}
+\usepackage{fullpage}
+\usepackage[margin=1.0in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+
+\usepackage{graphicx}
+\usepackage{type1cm}
+\usepackage{eso-pic}
+
+\makeatletter
+\AddToShipoutPicture{%
+  \setlength{\@tempdimb}{.5\paperwidth}%
+  \setlength{\@tempdimc}{.5\paperheight}%
+  \setlength{\unitlength}{1pt}%
+  \put(\strip@pt\@tempdimb,\strip@pt\@tempdimc){%
+    \makebox(0,0){\rotatebox{58}{
+        \textcolor[gray]{0.85}%
+        {\fontsize{3cm}{3cm}\selectfont{
+            \parbox{6cm}{Autor: Uwe Brauer\\
+              UCM}
+          }
+        }}}%
+  }%
+}
+\makeatother
+\usepackage{lipsum}
+\begin{document}
+
+\lipsum[1-2]
+
+\clearpage
+\lipsum[1-2]
+\end{document}

@@ -1,0 +1,44 @@
+% works only with texlive 2021
+% courtesy of Tobias Hilbrich
+% https://www.listserv.dfn.de/sympa/arc/tex-d-l/2021-10/msg00055.html
+\documentclass{beamer}
+\usepackage{tikz}
+\usetheme[secheader]{Madrid}
+\useoutertheme{infolines}
+\useoutertheme[footline=authortitle]{miniframes}
+
+\newcommand{\meinwasserzeichen}{	\raisebox{0mm}{
+		\begin{tikzpicture}
+		\fill[green, fill opacity=.5] (0,0) circle [radius=15mm];
+		\fill[yellow, fill opacity=.5] (0,0) circle [radius=10mm];
+		\fill[red, fill opacity=.5] (0,0) circle [radius=5mm];
+		\end{tikzpicture}
+	}
+}
+
+\AddToHook {shipout/foreground}[mylogo]{
+	\begin{tikzpicture}[remember picture,overlay]
+	\node[anchor=north east,yshift=0pt,xshift=0pt] at (current
+page.north east){\meinwasserzeichen};
+	\end{tikzpicture}
+}
+
+\usepackage{lipsum}
+
+  \title{}
+  \date{}
+  \author{}
+\begin{document}
+\begin{frame}[<+->]
+\lipsum[1]
+\end{frame}
+
+\begin{frame}[<+->]
+  \frametitle{Block}
+
+  \begin{block}{test}
+\lipsum[1]
+  \end{block}
+\end{frame}
+
+\end{document}
